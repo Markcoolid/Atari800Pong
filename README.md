@@ -10,8 +10,10 @@ No AI was used in the development of this software.
 
 I don't recommend playing this, it's not a good version of pong, but that wasn't the point of me developing this software.
 
-Known Issues
 
-Score increments through the entire font after 0-9
 
-Game has no win condition
+Known Issues:
+
+-Score increments through the entire font after 0-9
+
+-Game has no win condition
